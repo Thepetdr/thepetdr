@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Veterinary Dental Care in Sharjah | The Pet Dr",
+  title: { absolute: "Veterinary Dental Care in Sharjah | The Pet Dr" },
   description:
     "Professional pet dental cleaning, oral exams, extractions, dental X-rays, and gum disease treatment for dogs and cats in Sharjah. Safe anesthesia-supported dental care at The Pet Dr.",
   keywords: [
@@ -19,13 +20,14 @@ export const metadata: Metadata = {
     "Bad breath dog Sharjah",
   ],
   alternates: {
-    canonical: "https://thepetdr.ae/services/pet-dental-cleaning-sharjah",
+    canonical: "https://www.thepetdr.ae/services/pet-dental-cleaning-sharjah",
   },
   openGraph: {
     title: "Veterinary Dental Care in Sharjah | The Pet Dr",
     description:
       "Professional pet dental cleaning, extractions, X-rays, and gum disease treatment for dogs and cats in Sharjah.",
-    url: "https://thepetdr.ae/services/pet-dental-cleaning-sharjah",
+    url: "https://www.thepetdr.ae/services/pet-dental-cleaning-sharjah",
+    images: [DEFAULT_OG_IMAGE],
     siteName: "The Pet Dr",
     locale: "en_AE",
     type: "website",
@@ -38,7 +40,7 @@ const jsonLd = {
   name: "The Pet Dr",
   description:
     "Veterinary dental care in Sharjah including professional dental cleaning, oral exams, extractions, dental X-rays, and gum disease treatment.",
-  url: "https://thepetdr.ae/services/pet-dental-cleaning-sharjah",
+  url: "https://www.thepetdr.ae/services/pet-dental-cleaning-sharjah",
   areaServed: { "@type": "City", name: "Sharjah" },
   medicalSpecialty: "Veterinary",
   mainEntityOfPage: {

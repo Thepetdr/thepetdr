@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   description:
     "Comfortable cat boarding in Al Zahia, Sharjah. Short and long stays, attentive daily care and veterinary support. Contact us to arrange your cat's stay.",
   alternates: {
-    canonical: "https://thepetdr.ae/services/cat-boarding-pet-stays-sharjah",
+    canonical: "https://www.thepetdr.ae/services/cat-boarding-pet-stays-sharjah",
   },
 };
 

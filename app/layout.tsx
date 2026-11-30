@@ -5,6 +5,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingConcierge from "@/components/FloatingConcierge";
+import { SITE_URL, absoluteUrl } from "@/lib/seo";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -19,9 +20,15 @@ const geistMono = Geist_Mono({
 const clinicStructuredData = {
   "@context": "https://schema.org",
   "@type": "VeterinaryCare",
-  "@id": "https://thepetdr.ae/#clinic",
+  "@id": `${SITE_URL}/#clinic`,
   name: "The Pet Doctor Center",
-  url: "https://thepetdr.ae",
+  url: absoluteUrl("/"),
+  logo: absoluteUrl("/logo.png"),
+  image: [
+    absoluteUrl("/images/petdr-reception-story.webp"),
+    absoluteUrl("/images/petdr-treatment-room-wide.webp"),
+  ],
+  sameAs: ["https://www.instagram.com/the.petdr/"],
   telephone: "+97165573080",
   email: "info@thepetdr.ae",
   address: {
@@ -29,6 +36,12 @@ const clinicStructuredData = {
     streetAddress: "Al Zahia Boutique Villas, Villa 60",
     addressLocality: "Sharjah",
     addressCountry: "AE",
+  },
+  // From the Google Maps embed for "The Pet Doctor Center" on the Contact page.
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: 25.32383,
+    longitude: 55.46008,
   },
   openingHoursSpecification: [
     { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Saturday", "Sunday"], opens: "10:00", closes: "21:00" },
@@ -41,7 +54,7 @@ const clinicStructuredData = {
 } as const;
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://thepetdr.ae"),
+  metadataBase: new URL(SITE_URL),
 
   title: {
     default:
@@ -75,7 +88,6 @@ export const metadata: Metadata = {
       "Veterinary Clinic in Sharjah | The Pet Doctor Center",
     description:
       "Veterinary care for cats, dogs, birds and exotic pets in Sharjah. Consultations, vaccinations, surgery, grooming and cat boarding.",
-    url: "https://thepetdr.ae",
     siteName: "The Pet Doctor",
     locale: "en_AE",
     type: "website",

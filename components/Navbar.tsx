@@ -90,7 +90,7 @@ export default function Navbar() {
                     }`}
                   >
                     Services
-                    <svg
+                    <svg aria-hidden="true" focusable="false"
                       viewBox="0 0 24 24"
                       fill="none"
                       stroke="currentColor"
@@ -184,7 +184,7 @@ export default function Navbar() {
                     onClick={() => setServicesOpen(!servicesOpen)}
                   >
                     Services
-                    <svg
+                    <svg aria-hidden="true" focusable="false"
                       viewBox="0 0 24 24"
                       fill="none"
                       stroke="currentColor"

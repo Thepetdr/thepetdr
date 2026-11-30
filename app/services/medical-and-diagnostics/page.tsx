@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 
 /* ─── METADATA ─── */
 export const metadata: Metadata = {
-  title: "Medical & Diagnostic Services in Sharjah | The Pet Dr",
+  title: { absolute: "Medical & Diagnostic Services in Sharjah | The Pet Dr" },
   description:
     "Advanced veterinary diagnostics in Sharjah — in-house lab testing, rapid diagnostics, ultrasound, avian & exotic pet testing, pet travel health certificates. Dogs, cats, birds & exotic animals.",
   keywords: [
@@ -26,12 +27,13 @@ export const metadata: Metadata = {
     "Exotic Pet Vet UAE",
     "Pet Ultrasound Sharjah",
   ],
-  alternates: { canonical: "https://thepetdr.ae/services/medical-and-diagnostics" },
+  alternates: { canonical: "https://www.thepetdr.ae/services/medical-and-diagnostics" },
   openGraph: {
     title: "Medical & Diagnostic Services in Sharjah | The Pet Dr",
     description:
       "Comprehensive in-house and specialised veterinary diagnostics for dogs, cats, birds, and exotic pets in Sharjah, UAE.",
-    url: "https://thepetdr.ae/services/medical-and-diagnostics",
+    url: "https://www.thepetdr.ae/services/medical-and-diagnostics",
+    images: [DEFAULT_OG_IMAGE],
     siteName: "The Pet Dr",
     locale: "en_AE",
     type: "website",
@@ -46,7 +48,7 @@ const jsonLd = {
   name: "The Pet Dr",
   description:
     "Veterinary diagnostic clinic in Sharjah offering in-house lab testing, rapid diagnostics, ultrasound, avian & exotic pet testing, and pet travel health certificates.",
-  url: "https://thepetdr.ae/services/medical-and-diagnostics",
+  url: "https://www.thepetdr.ae/services/medical-and-diagnostics",
   areaServed: { "@type": "City", name: "Sharjah" },
   medicalSpecialty: "Veterinary",
   hasOfferCatalog: {

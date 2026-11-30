@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Professional Pet Grooming in Sharjah | The Pet Dr",
+  title: { absolute: "Professional Pet Grooming in Sharjah | The Pet Dr" },
   description:
     "Premium pet grooming in Sharjah — full grooming, breed-specific styling, creative grooming, cat grooming, medicated baths, and deshedding for dogs and cats.",
   keywords: [
@@ -21,13 +22,14 @@ export const metadata: Metadata = {
     "Dog grooming salon Sharjah",
   ],
   alternates: {
-    canonical: "https://thepetdr.ae/services/pet-grooming-sharjah",
+    canonical: "https://www.thepetdr.ae/services/pet-grooming-sharjah",
   },
   openGraph: {
     title: "Professional Pet Grooming in Sharjah | The Pet Dr",
     description:
       "Premium pet grooming in Sharjah — breed-specific styling, creative grooming, cat grooming, medicated baths, and low-stress handling.",
-    url: "https://thepetdr.ae/services/pet-grooming-sharjah",
+    url: "https://www.thepetdr.ae/services/pet-grooming-sharjah",
+    images: [DEFAULT_OG_IMAGE],
     siteName: "The Pet Dr",
     locale: "en_AE",
     type: "website",
@@ -40,7 +42,7 @@ const jsonLd = {
   name: "The Pet Dr Grooming",
   description:
     "Professional pet grooming salon in Sharjah offering full grooming, breed-specific styling, creative grooming, cat grooming, and medicated baths.",
-  url: "https://thepetdr.ae/services/pet-grooming-sharjah",
+  url: "https://www.thepetdr.ae/services/pet-grooming-sharjah",
   areaServed: { "@type": "City", name: "Sharjah" },
   mainEntityOfPage: {
     "@type": "FAQPage",
@@ -629,7 +631,7 @@ export default function PetGroomingPage() {
 
             <div className="flex flex-col sm:flex-row items-center gap-4 justify-center">
               <a
-                href="https://www.instagram.com/thepetdr"
+                href="https://www.instagram.com/the.petdr/"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 bg-gradient-to-r from-pink-500 to-purple-600 text-white px-6 py-3.5 rounded-full text-sm font-semibold hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300"

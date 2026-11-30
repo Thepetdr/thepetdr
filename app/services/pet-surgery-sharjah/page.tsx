@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Advanced Veterinary Surgery in Sharjah | The Pet Dr",
+  title: { absolute: "Advanced Veterinary Surgery in Sharjah | The Pet Dr" },
   description:
     "Safe, modern surgical care for dogs, cats, birds, and exotic pets in Sharjah. Routine procedures, emergency surgery, advanced soft tissue surgery, BOAS airway surgery, ophthalmic surgery, and post-operative recovery care.",
   keywords: [
@@ -24,13 +25,14 @@ export const metadata: Metadata = {
     "Emergency vet surgery UAE",
   ],
   alternates: {
-    canonical: "https://thepetdr.ae/services/pet-surgery-sharjah",
+    canonical: "https://www.thepetdr.ae/services/pet-surgery-sharjah",
   },
   openGraph: {
     title: "Advanced Veterinary Surgery in Sharjah | The Pet Dr",
     description:
       "Routine, emergency, soft tissue, BOAS airway, and ophthalmic veterinary surgery in Sharjah for dogs, cats, birds, and exotic pets.",
-    url: "https://thepetdr.ae/services/pet-surgery-sharjah",
+    url: "https://www.thepetdr.ae/services/pet-surgery-sharjah",
+    images: [DEFAULT_OG_IMAGE],
     siteName: "The Pet Dr",
     locale: "en_AE",
     type: "website",
@@ -43,7 +45,7 @@ const jsonLd = {
   name: "The Pet Dr",
   description:
     "Veterinary surgery clinic in Sharjah offering routine, emergency, soft tissue, BOAS airway, and ophthalmic surgery for pets.",
-  url: "https://thepetdr.ae/services/pet-surgery-sharjah",
+  url: "https://www.thepetdr.ae/services/pet-surgery-sharjah",
   areaServed: { "@type": "City", name: "Sharjah" },
   medicalSpecialty: "Veterinary",
   mainEntityOfPage: {

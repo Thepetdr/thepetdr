@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
+import { absoluteUrl } from "@/lib/seo";
 
 // List only published, verified Next.js routes. Avoid fabricated modification dates.
-const BASE_URL = "https://thepetdr.ae";
 const paths = [
   "/", "/about", "/contact", "/services",
   "/services/veterinary-care",
@@ -20,5 +20,5 @@ const paths = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return paths.map((path) => ({ url: `${BASE_URL}${path === "/" ? "" : path}` }));
+  return paths.map((path) => ({ url: absoluteUrl(path) }));
 }
