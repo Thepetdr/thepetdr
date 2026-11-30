@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Pet Boarding & Daycare in Sharjah | The Pet Dr",
+  title: { absolute: "Pet Boarding & Daycare in Sharjah | The Pet Dr" },
   description:
     "Safe, clean, and comfortable pet boarding and daycare in Sharjah. Supervised care, medication administration, cat suites, and daily hygiene for dogs and cats.",
   keywords: [
@@ -18,13 +19,14 @@ export const metadata: Metadata = {
     "Overnight pet care UAE",
   ],
   alternates: {
-    canonical: "https://thepetdr.ae/services/pet-boarding-daycare-sharjah",
+    canonical: "https://www.thepetdr.ae/services/pet-boarding-daycare-sharjah",
   },
   openGraph: {
     title: "Pet Boarding & Daycare in Sharjah | The Pet Dr",
     description:
       "Safe and comfortable pet boarding and daycare in Sharjah with supervised care, medication support, and clean accommodations for dogs and cats.",
-    url: "https://thepetdr.ae/services/pet-boarding-daycare-sharjah",
+    url: "https://www.thepetdr.ae/services/pet-boarding-daycare-sharjah",
+    images: [DEFAULT_OG_IMAGE],
     siteName: "The Pet Dr",
     locale: "en_AE",
     type: "website",
@@ -37,7 +39,7 @@ const jsonLd = {
   name: "The Pet Dr",
   description:
     "Pet boarding and daycare facility in Sharjah offering supervised stays, medication administration, cat suites, and daily care for dogs and cats.",
-  url: "https://thepetdr.ae/services/pet-boarding-daycare-sharjah",
+  url: "https://www.thepetdr.ae/services/pet-boarding-daycare-sharjah",
   areaServed: { "@type": "City", name: "Sharjah" },
   mainEntityOfPage: {
     "@type": "FAQPage",

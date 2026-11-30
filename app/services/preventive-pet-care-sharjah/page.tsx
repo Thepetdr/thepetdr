@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Preventive Pet Care in Sharjah | Annual Wellness Exams | The Pet Dr",
+  title: { absolute: "Preventive Pet Care in Sharjah | Annual Wellness Exams | The Pet Dr" },
   description:
     "Comprehensive preventive pet care in Sharjah — annual wellness exams, vaccinations, dental checks, parasite prevention & senior pet health programmes. Book at The Pet Dr.",
   keywords: [
@@ -16,12 +17,13 @@ export const metadata: Metadata = {
     "Parasite Prevention Sharjah",
     "The Pet Dr Sharjah",
   ],
-  alternates: { canonical: "https://thepetdr.ae/services/preventive-pet-care-sharjah" },
+  alternates: { canonical: "https://www.thepetdr.ae/services/preventive-pet-care-sharjah" },
   openGraph: {
     title: "Preventive Pet Care in Sharjah | The Pet Dr",
     description:
       "Annual wellness exams, vaccinations, dental care & parasite prevention for dogs and cats in Sharjah. Expert vet care at The Pet Dr.",
-    url: "https://thepetdr.ae/services/preventive-pet-care-sharjah",
+    url: "https://www.thepetdr.ae/services/preventive-pet-care-sharjah",
+    images: [DEFAULT_OG_IMAGE],
     siteName: "The Pet Dr",
     locale: "en_AE",
     type: "website",
@@ -33,7 +35,7 @@ const jsonLd = {
   "@type": "MedicalBusiness",
   name: "The Pet Dr",
   description: "Preventive pet care clinic in Sharjah offering wellness exams, vaccinations, dental care, and parasite prevention for dogs and cats.",
-  url: "https://thepetdr.ae/services/preventive-pet-care-sharjah",
+  url: "https://www.thepetdr.ae/services/preventive-pet-care-sharjah",
   areaServed: { "@type": "City", name: "Sharjah" },
   medicalSpecialty: "Veterinary",
   mainEntityOfPage: {

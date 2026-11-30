@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Pet Vaccinations in Sharjah | Dogs, Cats, Puppies & Kittens | The Pet Dr",
+  title: { absolute: "Pet Vaccinations in Sharjah | Dogs, Cats, Puppies & Kittens | The Pet Dr" },
   description:
     "Safe, up-to-date vaccinations for dogs, cats, puppies, and kittens in Sharjah. Core vaccines, rabies, kennel cough, anti-tick & fungal protocols. Book at The Pet Dr.",
   keywords: [
@@ -16,12 +17,13 @@ export const metadata: Metadata = {
     "Anti Tick Vaccination Sharjah",
     "Pet Immunisation Sharjah",
   ],
-  alternates: { canonical: "https://thepetdr.ae/services/pet-vaccinations-sharjah" },
+  alternates: { canonical: "https://www.thepetdr.ae/services/pet-vaccinations-sharjah" },
   openGraph: {
     title: "Pet Vaccinations in Sharjah | The Pet Dr",
     description:
       "Protect your pets from preventable diseases with safe, up-to-date vaccination protocols for dogs, cats, puppies, and kittens at The Pet Dr, Sharjah.",
-    url: "https://thepetdr.ae/services/pet-vaccinations-sharjah",
+    url: "https://www.thepetdr.ae/services/pet-vaccinations-sharjah",
+    images: [DEFAULT_OG_IMAGE],
     siteName: "The Pet Dr",
     locale: "en_AE",
     type: "website",
@@ -33,7 +35,7 @@ const jsonLd = {
   "@type": "MedicalBusiness",
   name: "The Pet Dr",
   description: "Pet vaccination clinic in Sharjah offering core and lifestyle vaccines for dogs, cats, puppies, and kittens.",
-  url: "https://thepetdr.ae/services/pet-vaccinations-sharjah",
+  url: "https://www.thepetdr.ae/services/pet-vaccinations-sharjah",
   areaServed: { "@type": "City", name: "Sharjah" },
   medicalSpecialty: "Veterinary",
   hasOfferCatalog: {

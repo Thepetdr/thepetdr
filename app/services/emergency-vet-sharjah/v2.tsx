@@ -18,13 +18,13 @@ export const metadata: Metadata = {
     "Cat emergency UAE",
   ],
   alternates: {
-    canonical: "https://thepetdr.com/services/emergency-vet-sharjah",
+    canonical: "https://www.thepetdr.ae/services/emergency-vet-sharjah",
   },
   openGraph: {
     title: "Emergency Vet in Sharjah | The Pet Dr",
     description:
       "Urgent veterinary care for pets in Sharjah. Immediate attention for breathing difficulty, seizures, trauma, poisoning, collapse, and critical conditions.",
-    url: "https://thepetdr.com/services/emergency-vet-sharjah",
+    url: "https://www.thepetdr.ae/services/emergency-vet-sharjah",
     siteName: "The Pet Dr",
     locale: "en_AE",
     type: "website",
@@ -37,7 +37,7 @@ const jsonLd = {
   name: "The Pet Dr",
   description:
     "Emergency veterinary clinic in Sharjah providing urgent care for pets with critical conditions including trauma, poisoning, seizures, and breathing difficulties.",
-  url: "https://thepetdr.com/services/emergency-vet-sharjah",
+  url: "https://www.thepetdr.ae/services/emergency-vet-sharjah",
   areaServed: { "@type": "City", name: "Sharjah" },
   medicalSpecialty: "Veterinary",
   availableService: { "@type": "MedicalProcedure", name: "Emergency Veterinary Care" },

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Emergency Vet in Sharjah | The Pet Dr",
+  title: { absolute: "Emergency Vet in Sharjah | The Pet Dr" },
   description:
     "Urgent veterinary care for pets in Sharjah requiring immediate medical attention — critical care, diagnostics, trauma, poisoning, seizures, and emergency treatment.",
   keywords: [
@@ -18,13 +19,14 @@ export const metadata: Metadata = {
     "Cat emergency UAE",
   ],
   alternates: {
-    canonical: "https://thepetdr.ae/services/emergency-vet-sharjah",
+    canonical: "https://www.thepetdr.ae/services/emergency-vet-sharjah",
   },
   openGraph: {
     title: "Emergency Vet in Sharjah | The Pet Dr",
     description:
       "Urgent veterinary care for pets in Sharjah. Immediate attention for breathing difficulty, seizures, trauma, poisoning, collapse, and critical conditions.",
-    url: "https://thepetdr.ae/services/emergency-vet-sharjah",
+    url: "https://www.thepetdr.ae/services/emergency-vet-sharjah",
+    images: [DEFAULT_OG_IMAGE],
     siteName: "The Pet Dr",
     locale: "en_AE",
     type: "website",
@@ -37,7 +39,7 @@ const jsonLd = {
   name: "The Pet Doctor Center",
   description:
     "Emergency veterinary clinic in Sharjah providing urgent care for pets with critical conditions including trauma, poisoning, seizures, and breathing difficulties.",
-  url: "https://thepetdr.ae/services/emergency-vet-sharjah",
+  url: "https://www.thepetdr.ae/services/emergency-vet-sharjah",
   telephone: "+971542797875",
   areaServed: { "@type": "City", name: "Sharjah" },
   medicalSpecialty: "Veterinary",

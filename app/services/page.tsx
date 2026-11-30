@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { absoluteUrl } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Our Services | ThePetDr - Premium Pet Care in Sharjah",
+  title: { absolute: "Our Services | ThePetDr - Premium Pet Care in Sharjah" },
   description:
     "Explore ThePetDr's complete range of premium pet care services in Sharjah — veterinary care, surgery, diagnostics, dental, grooming, boarding, vaccinations, holistic wellness, pet shop, and dog park.",
+  alternates: { canonical: absoluteUrl("/services") },
 };
 
 // ─── DATA ─────────────────────────────────────────────────────────────────────
